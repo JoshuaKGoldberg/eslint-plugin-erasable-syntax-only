@@ -81,7 +81,7 @@
 		"eslint": ">=9",
 		"typescript": ">=5"
 	},
-	"packageManager": "pnpm@12.26.0",
+	"packageManager": "pnpm@12.27.0",
 	"engines": {
 		"node": "^20.19.0 || ^22.13.0 || >=24"
 	},
