@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.8.0](https://github.com/JoshuaKGoldberg/eslint-plugin-erasable-syntax-only/compare/0.7.3...0.8.0) (2026-12-25)
+
+### Features
+
+- raise the minimum Node.js version to 22.22.2 ([#623](https://github.com/JoshuaKGoldberg/eslint-plugin-erasable-syntax-only/issues/623)) ([665f4c7](https://github.com/JoshuaKGoldberg/eslint-plugin-erasable-syntax-only/commit/665f4c7283a50bcc59534361a81b2d2f647b0ceb)), closes [#622](https://github.com/JoshuaKGoldberg/eslint-plugin-erasable-syntax-only/issues/622), references [#615](https://github.com/JoshuaKGoldberg/eslint-plugin-erasable-syntax-only/issues/615)
+
 ## [0.7.3](https://github.com/JoshuaKGoldberg/eslint-plugin-erasable-syntax-only/compare/0.7.2...0.7.3) (2026-11-24)
 
 ### Bug Fixes
